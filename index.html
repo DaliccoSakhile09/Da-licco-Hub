@@ -28,9 +28,25 @@ body:before{content:"";position:fixed;inset:0;background:radial-gradient(600px 3
 .channel p{margin:6px 0 12px;color:#e9d5ff;font-size:14px}
 .channel a{display:block;background:#fff;color:#7c3aed;padding:14px;border-radius:14px;font-weight:900;text-decoration:none;margin-top:8px}
 .small{font-size:13px;color:#93c5fd;text-align:center;margin-top:20px}
+#xmasPopup{position:fixed;inset:0;z-index:99999;background:radial-gradient(circle at top,#0066ff,#001f5c 65%,#020617);display:flex;align-items:center;justify-content:center;font-family:sans-serif;overflow:hidden;padding:16px}
+.xmasBox{position:relative;z-index:2;background:linear-gradient(135deg,#001f5c,#0066ff);color:#fff;text-align:center;padding:35px 25px;border-radius:20px;max-width:85%;border:3px solid gold;box-shadow:0 0 35px gold}
+.xmasBox h1{margin:0 0 15px;font-size:32px;color:gold}
+.xmasBox p{font-size:18px;line-height:1.5}
+.xmasBox button{margin-top:20px;background:gold;color:#001f5c;border:0;padding:14px 25px;border-radius:30px;font-weight:900;font-size:16px;cursor:pointer}
+.ice{position:absolute;top:-20px;color:#dff4ff;pointer-events:none;animation:fall linear forwards;text-shadow:0 0 8px #fff;z-index:1}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
 </style>
 </head>
 <body>
+
+<div id="xmasPopup">
+  <div class="xmasBox">
+    <h1>🎄 Merry Christmas! 🎅</h1>
+    <p>Wishing you a Merry Christmas<br>and a Happy New Yearrrrr! ✨</p>
+    <button onclick="document.getElementById('xmasPopup').remove()">Continue to Hub →</button>
+  </div>
+</div>
+
 <div class="wrap">
 <div class="logo">DALICCO<span> HUB</span></div>
 <span class="badge">⚡ ALL MY WORK • ONE PLACE ⚡</span>
@@ -85,5 +101,19 @@ body:before{content:"";position:fixed;inset:0;background:radial-gradient(600px 3
 
 <p class="small">Dalicco • Hyper Blue • Made in SA 🇿🇦 • Same Day, No Waiting<br>DEV: dalicco_sakhile1 👑</p>
 </div>
+
+<script>
+let iceTimer=setInterval(()=>{
+ let p=document.getElementById('xmasPopup');
+ if(!p){clearInterval(iceTimer);return}
+ let s=document.createElement('div');
+ s.className='ice'; s.textContent='❄';
+ s.style.left=Math.random()*100+'%';
+ s.style.fontSize=(12+Math.random()*24)+'px';
+ s.style.animationDuration=(3+Math.random()*4)+'s';
+ p.appendChild(s);
+ setTimeout(()=>s.remove(),7000);
+},200);
+</script>
 </body>
 </html>
