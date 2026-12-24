@@ -28,11 +28,12 @@ body:before{content:"";position:fixed;inset:0;background:radial-gradient(600px 3
 .channel p{margin:6px 0 12px;color:#e9d5ff;font-size:14px}
 .channel a{display:block;background:#fff;color:#7c3aed;padding:14px;border-radius:14px;font-weight:900;text-decoration:none;margin-top:8px}
 .small{font-size:13px;color:#93c5fd;text-align:center;margin-top:20px}
-#xmasPopup{position:fixed;inset:0;z-index:99999;background:radial-gradient(circle at top,#0066ff,#001f5c 65%,#020617);display:flex;align-items:center;justify-content:center;font-family:sans-serif;overflow:hidden;padding:16px}
-.xmasBox{position:relative;z-index:2;background:linear-gradient(135deg,#001f5c,#0066ff);color:#fff;text-align:center;padding:35px 25px;border-radius:20px;max-width:85%;border:3px solid gold;box-shadow:0 0 35px gold}
-.xmasBox h1{margin:0 0 15px;font-size:32px;color:gold}
-.xmasBox p{font-size:18px;line-height:1.5}
-.xmasBox button{margin-top:20px;background:gold;color:#001f5c;border:0;padding:14px 25px;border-radius:30px;font-weight:900;font-size:16px;cursor:pointer}
+#xmasPopup{position:fixed;inset:0;z-index:99999;background:radial-gradient(circle at top,#0066ff,#000814 60%,#000);display:flex;align-items:center;justify-content:center;font-family:sans-serif;overflow:hidden;padding:16px}
+.xmasBox{position:relative;z-index:2;background:linear-gradient(135deg,#000,#001f5c,#0066ff);color:#fff;text-align:center;padding:40px 25px;border-radius:20px;max-width:90%;border:3px solid gold;box-shadow:0 0 25px gold,0 0 60px #0066ff;animation:pulse 1.2s infinite alternate}
+@keyframes pulse{from{transform:scale(1)}to{transform:scale(1.03)}}
+.xmasBox h1{margin:0 0 15px;font-size:38px;color:gold;text-transform:uppercase;text-shadow:0 0 20px gold}
+.xmasBox p{font-size:19px;line-height:1.5;font-weight:700}
+.xmasBox button{margin-top:22px;background:linear-gradient(90deg,gold,#ff8c00);color:#000;border:0;padding:16px 28px;border-radius:30px;font-weight:900;font-size:17px;cursor:pointer;box-shadow:0 0 25px gold;text-transform:uppercase}
 .ice{position:absolute;top:-20px;color:#dff4ff;pointer-events:none;animation:fall linear forwards;text-shadow:0 0 8px #fff;z-index:1}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
 </style>
@@ -53,43 +54,33 @@ body:before{content:"";position:fixed;inset:0;background:radial-gradient(600px 3
 <p class="sub">No head. Just tap a project and go. 💙</p>
 
 <a class="card" href="https://daliccosakhile09.github.io/Dalicco-ngl/" target="_blank">
-<div class="emoji">💙⚡</div>
-<h3>Dalicco Q&A — Hyper Blue</h3>
+<div class="emoji">💙⚡</div><h3>Dalicco Q&A — Hyper Blue</h3>
 <p>Send & receive anonymous messages. Create your link, share to Status, reshare messages.</p>
-<span class="tag">NEW DROP • LIVE</span>
-<div class="go">OPEN Q&A →</div>
+<span class="tag">NEW DROP • LIVE</span><div class="go">OPEN Q&A →</div>
 </a>
 
 <a class="card" href="https://da-licco-md.onrender.com" target="_blank">
-<div class="emoji">🤖</div>
-<h3>Da-Licco MD — Portfolio & Pairing</h3>
+<div class="emoji">🤖</div><h3>Da-Licco MD — Portfolio & Pairing</h3>
 <p>My WhatsApp Bot. Tap GO TO PAIRING inside to get your 8-digit code.</p>
-<span class="tag purple">WHATSAPP BOT • PAIRING</span>
-<div class="go">OPEN DA-LICCO MD →</div>
+<span class="tag purple">WHATSAPP BOT • PAIRING</span><div class="go">OPEN DA-LICCO MD →</div>
 </a>
 
 <a class="card" href="https://da-licco-md.onrender.com" target="_blank">
-<div class="emoji">🛡️</div>
-<h3>Safety Hub — Inside Da-Licco MD</h3>
+<div class="emoji">🛡️</div><h3>Safety Hub — Inside Da-Licco MD</h3>
 <p>How to spot bad bots, protect your groups & privacy. Tap OPEN SAFETY HUB inside MD site. Free, no signup.</p>
-<span class="tag green">SAFETY • FREE</span>
-<div class="go">OPEN SAFETY HUB →</div>
+<span class="tag green">SAFETY • FREE</span><div class="go">OPEN SAFETY HUB →</div>
 </a>
 
 <a class="card" href="https://dalicco-confessions.onrender.com" target="_blank">
-<div class="emoji">💜🕊️</div>
-<h3>Ink & Thoughts — Confessions</h3>
+<div class="emoji">💜🕊️</div><h3>Ink & Thoughts — Confessions</h3>
 <p>Send anonymous confession — no name, no number, no one will know 🤫</p>
-<span class="tag pink">CONFESS • LIVE NOW</span>
-<div class="go">CONFESS NOW →</div>
+<span class="tag pink">CONFESS • LIVE NOW</span><div class="go">CONFESS NOW →</div>
 </a>
 
 <a class="card" href="https://wa.me/27786436908" target="_blank">
-<div class="emoji">👑💬</div>
-<h3>Chat Owner — Da Licco Sakhile</h3>
+<div class="emoji">👑💬</div><h3>Chat Owner — Da Licco Sakhile</h3>
 <p>WhatsApp only — no calls. Chat to me direct.</p>
-<span class="tag orange">OWNER</span>
-<div class="go">CHAT ON WHATSAPP →</div>
+<span class="tag orange">OWNER</span><div class="go">CHAT ON WHATSAPP →</div>
 </a>
 
 <div class="channel">
@@ -109,11 +100,11 @@ let iceTimer=setInterval(()=>{
  let s=document.createElement('div');
  s.className='ice'; s.textContent='❄';
  s.style.left=Math.random()*100+'%';
- s.style.fontSize=(12+Math.random()*24)+'px';
- s.style.animationDuration=(3+Math.random()*4)+'s';
+ s.style.fontSize=(12+Math.random()*28)+'px';
+ s.style.animationDuration=(2+Math.random()*3)+'s';
  p.appendChild(s);
- setTimeout(()=>s.remove(),7000);
-},200);
+ setTimeout(()=>s.remove(),5000);
+},80);
 </script>
 </body>
 </html>
