@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dalicco — All Projects</title>
+<title>Dalicco - All Projects</title>
 <style>
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui;background:#020617;color:#fff;min-height:100vh}
@@ -28,13 +28,18 @@ body:before{content:"";position:fixed;inset:0;background:radial-gradient(600px 3
 .channel p{margin:6px 0 12px;color:#e9d5ff;font-size:14px}
 .channel a{display:block;background:#fff;color:#7c3aed;padding:14px;border-radius:14px;font-weight:900;text-decoration:none;margin-top:8px}
 .small{font-size:13px;color:#93c5fd;text-align:center;margin-top:20px}
-#xmasPopup{position:fixed;inset:0;z-index:99999;background:radial-gradient(circle at top,#0066ff,#000814 60%,#000);display:flex;align-items:center;justify-content:center;font-family:sans-serif;overflow:hidden;padding:16px}
-.xmasBox{position:relative;z-index:2;background:linear-gradient(135deg,#000,#001f5c,#0066ff);color:#fff;text-align:center;padding:40px 25px;border-radius:20px;max-width:90%;border:3px solid gold;box-shadow:0 0 25px gold,0 0 60px #0066ff;animation:pulse 1.2s infinite alternate}
-@keyframes pulse{from{transform:scale(1)}to{transform:scale(1.03)}}
-.xmasBox h1{margin:0 0 15px;font-size:36px;color:gold;text-shadow:0 0 20px gold}
-.xmasBox p{font-size:18px;line-height:1.6}
-.xmasBox button{margin-top:22px;background:linear-gradient(90deg,gold,#ff8c00);color:#000;border:0;padding:16px 28px;border-radius:30px;font-weight:900;font-size:16px;cursor:pointer;box-shadow:0 0 25px gold}
-.ice{position:absolute;top:-20px;color:#dff4ff;pointer-events:none;animation:fall linear forwards;text-shadow:0 0 8px #fff;z-index:1}
+#xmasPopup{position:fixed;inset:0;z-index:99999;background:#020617;display:flex;align-items:center;justify-content:center;font-family:system-ui;overflow:hidden;padding:16px}
+#xmasPopup:before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 20% 0%,#2563eb66,transparent),radial-gradient(600px 300px at 90% 20%,#06b6d455,transparent),radial-gradient(500px 400px at 50% 100%,#7c3aed55,transparent)}
+.xmasBox{position:relative;z-index:2;background:rgba(15,23,42,.95);color:#fff;text-align:center;padding:34px 24px;border-radius:24px;max-width:440px;width:100%;border:1px solid #1e40af;box-shadow:0 0 25px #2563eb88,0 0 60px #06b6d444;animation:pulse 1.4s infinite alternate}
+@keyframes pulse{from{transform:scale(1)}to{transform:scale(1.02)}}
+.xmasLogo{font-size:15px;font-weight:900;letter-spacing:2px;color:#38bdf8;text-shadow:0 0 15px #06b6d4}
+.xmasBadge{background:linear-gradient(90deg,#2563eb,#06b6d4);padding:7px 14px;border-radius:999px;font-size:12px;font-weight:800;display:block;width:fit-content;margin:12px auto;box-shadow:0 0 20px #2563eb}
+.xmasBox h1{margin:10px 0;font-size:38px;line-height:1.1;text-shadow:0 0 20px #3b82f6,0 0 40px #06b6d4}
+.xmasBox h1 span{background:linear-gradient(90deg,#3b82f6,#06b6d4,#a855f7);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.xmasBox p{font-size:16px;line-height:1.6;color:#93c5fd;margin:0}
+.xmasBox button{margin-top:24px;width:100%;background:linear-gradient(90deg,#2563eb,#06b6d4);color:#fff;border:0;padding:16px 28px;border-radius:14px;font-weight:900;font-size:16px;cursor:pointer;box-shadow:0 0 25px #2563eb}
+.xmasBox button:active{transform:scale(.97)}
+.ice{position:absolute;top:-20px;color:#bae6fd;pointer-events:none;animation:fall linear forwards;text-shadow:0 0 10px #38bdf8;z-index:1}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
 </style>
 </head>
@@ -42,8 +47,10 @@ body:before{content:"";position:fixed;inset:0;background:radial-gradient(600px 3
 
 <div id="xmasPopup">
   <div class="xmasBox">
-    <h1>🎄 Merry Christmas</h1>
-    <p>Thank you for supporting Dalicco this year.<br>Wishing you a joyful Christmas and a successful New Year. ✨</p>
+    <div class="xmasLogo">DALICCO HUB ⚡🔵⚡</div>
+    <span class="xmasBadge">🎄 CHRISTMAS DROP • HYPER BLUE ❄️</span>
+    <h1>Merry <span>Christmas</span> 🎄</h1>
+    <p>Thank you for supporting Dalicco this year.<br>Wishing you a joyful Christmas and a successful New Year. ✨💙</p>
     <button onclick="document.getElementById('xmasPopup').remove()">Continue to Hub →</button>
   </div>
 </div>
@@ -54,32 +61,32 @@ body:before{content:"";position:fixed;inset:0;background:radial-gradient(600px 3
 <p class="sub">No head. Just tap a project and go. 💙</p>
 
 <a class="card" href="https://daliccosakhile09.github.io/Dalicco-ngl/" target="_blank">
-<div class="emoji">💙⚡</div><h3>Dalicco Q&A — Hyper Blue</h3>
+<div class="emoji">💙⚡</div><h3>Dalicco Q&A - Hyper Blue</h3>
 <p>Send & receive anonymous messages. Create your link, share to Status, reshare messages.</p>
 <span class="tag">NEW DROP • LIVE</span><div class="go">OPEN Q&A →</div>
 </a>
 
 <a class="card" href="https://da-licco-md.onrender.com" target="_blank">
-<div class="emoji">🤖</div><h3>Da-Licco MD — Portfolio & Pairing</h3>
+<div class="emoji">🤖</div><h3>Da-Licco MD - Portfolio & Pairing</h3>
 <p>My WhatsApp Bot. Tap GO TO PAIRING inside to get your 8-digit code.</p>
 <span class="tag purple">WHATSAPP BOT • PAIRING</span><div class="go">OPEN DA-LICCO MD →</div>
 </a>
 
 <a class="card" href="https://da-licco-md.onrender.com" target="_blank">
-<div class="emoji">🛡️</div><h3>Safety Hub — Inside Da-Licco MD</h3>
+<div class="emoji">🛡️</div><h3>Safety Hub - Inside Da-Licco MD</h3>
 <p>How to spot bad bots, protect your groups & privacy. Tap OPEN SAFETY HUB inside MD site. Free, no signup.</p>
 <span class="tag green">SAFETY • FREE</span><div class="go">OPEN SAFETY HUB →</div>
 </a>
 
 <a class="card" href="https://dalicco-confessions.onrender.com" target="_blank">
-<div class="emoji">💜🕊️</div><h3>Ink & Thoughts — Confessions</h3>
-<p>Send anonymous confession — no name, no number, no one will know 🤫</p>
+<div class="emoji">💜🕊️</div><h3>Ink & Thoughts - Confessions</h3>
+<p>Send anonymous confession, no name, no number, no one will know 🤫</p>
 <span class="tag pink">CONFESS • LIVE NOW</span><div class="go">CONFESS NOW →</div>
 </a>
 
 <a class="card" href="https://wa.me/27786436908" target="_blank">
-<div class="emoji">👑💬</div><h3>Chat Owner — Da Licco Sakhile</h3>
-<p>WhatsApp only — no calls. Chat to me direct.</p>
+<div class="emoji">👑💬</div><h3>Chat Owner - Da Licco Sakhile</h3>
+<p>WhatsApp only, no calls. Chat to me direct.</p>
 <span class="tag orange">OWNER</span><div class="go">CHAT ON WHATSAPP →</div>
 </a>
 
